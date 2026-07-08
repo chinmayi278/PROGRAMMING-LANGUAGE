@@ -1,0 +1,14 @@
+# Prints the first 15 Fibonacci numbers using recursion.
+
+func fib(n) {
+    if n <= 1 {
+        return n
+    }
+    return fib(n - 1) + fib(n - 2)
+}
+
+let i = 0
+while i < 15 {
+    print(fib(i))
+    i = i + 1
+}

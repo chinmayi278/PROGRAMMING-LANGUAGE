@@ -1,0 +1,23 @@
+# Prints every prime number between 2 and 100.
+
+func is_prime(n) {
+    if n < 2 {
+        return false
+    }
+    let i = 2
+    while i * i <= n {
+        if n % i == 0 {
+            return false
+        }
+        i = i + 1
+    }
+    return true
+}
+
+let num = 2
+while num <= 100 {
+    if is_prime(num) {
+        print(num)
+    }
+    num = num + 1
+}

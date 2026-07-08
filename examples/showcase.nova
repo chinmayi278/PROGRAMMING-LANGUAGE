@@ -1,0 +1,27 @@
+# Bonus showcase: arrays, dictionaries, switch, imports, and the standard library.
+
+import math
+
+let marks = [90, 80, 100]
+print(marks[2])
+print("Average-ish sqrt: ${sqrt(marks[2])}")
+print("Pi from math module: ${math.PI}")
+
+let person = {"name": "Alex", "age": 20}
+print(person.name)
+
+let day = 3
+switch day {
+case 1:
+    print("Monday")
+case 2:
+    print("Tuesday")
+case 3:
+    print("Wednesday")
+default:
+    print("Unknown day")
+}
+
+for m in marks {
+    print("Mark: ${m}")
+}

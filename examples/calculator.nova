@@ -1,0 +1,25 @@
+# Simple calculator demonstrating functions, arithmetic, and string interpolation.
+
+func add(a, b) {
+    return a + b
+}
+
+func subtract(a, b) {
+    return a - b
+}
+
+func multiply(a, b) {
+    return a * b
+}
+
+func divide(a, b) {
+    return a / b
+}
+
+let a = 10
+let b = 20
+
+print("Sum: ${add(a, b)}")
+print("Difference: ${subtract(a, b)}")
+print("Product: ${multiply(a, b)}")
+print("Quotient: ${divide(a, b)}")
